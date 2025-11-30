@@ -1,5 +1,5 @@
 {
-  "ultimo_aggiornamento": "2025-11-18",
+  "ultimo_aggiornamento": "2025-11-28",
   "estrazioni": [
     {
       "data": "2025-01-02",
@@ -19782,6 +19782,121 @@
       ]
     },
     {
+      "data": "2025-10-29",
+      "ruote": [
+        {
+          "ruota": "Bari",
+          "numeri": [
+            72,
+            81,
+            38,
+            87,
+            2
+          ]
+        },
+        {
+          "ruota": "Cagliari",
+          "numeri": [
+            30,
+            26,
+            42,
+            46,
+            27
+          ]
+        },
+        {
+          "ruota": "Firenze",
+          "numeri": [
+            51,
+            25,
+            29,
+            48,
+            58
+          ]
+        },
+        {
+          "ruota": "Genova",
+          "numeri": [
+            71,
+            28,
+            26,
+            10,
+            7
+          ]
+        },
+        {
+          "ruota": "Milano",
+          "numeri": [
+            52,
+            21,
+            20,
+            51,
+            77
+          ]
+        },
+        {
+          "ruota": "Napoli",
+          "numeri": [
+            36,
+            23,
+            42,
+            34,
+            2
+          ]
+        },
+        {
+          "ruota": "Palermo",
+          "numeri": [
+            90,
+            80,
+            87,
+            30,
+            43
+          ]
+        },
+        {
+          "ruota": "Roma",
+          "numeri": [
+            78,
+            40,
+            75,
+            20,
+            44
+          ]
+        },
+        {
+          "ruota": "Torino",
+          "numeri": [
+            12,
+            61,
+            4,
+            21,
+            25
+          ]
+        },
+        {
+          "ruota": "Venezia",
+          "numeri": [
+            62,
+            22,
+            49,
+            46,
+            72
+          ]
+        },
+        {
+          "ruota": "Nazionale",
+          "numeri": [
+            45,
+            23,
+            58,
+            10,
+            62
+          ]
+        }
+      ]
+    },
+    {
       "data": "2025-10-30",
       "ruote": [
         {
@@ -21157,6 +21272,696 @@
             1,
             2,
             38
+          ]
+        }
+      ]
+    },
+    {
+      "data": "2025-11-20",
+      "ruote": [
+        {
+          "ruota": "Bari",
+          "numeri": [
+            76,
+            70,
+            55,
+            49,
+            27
+          ]
+        },
+        {
+          "ruota": "Cagliari",
+          "numeri": [
+            90,
+            41,
+            9,
+            46,
+            39
+          ]
+        },
+        {
+          "ruota": "Firenze",
+          "numeri": [
+            88,
+            57,
+            41,
+            13,
+            29
+          ]
+        },
+        {
+          "ruota": "Genova",
+          "numeri": [
+            70,
+            38,
+            43,
+            12,
+            59
+          ]
+        },
+        {
+          "ruota": "Milano",
+          "numeri": [
+            54,
+            57,
+            38,
+            84,
+            80
+          ]
+        },
+        {
+          "ruota": "Napoli",
+          "numeri": [
+            78,
+            42,
+            68,
+            47,
+            27
+          ]
+        },
+        {
+          "ruota": "Palermo",
+          "numeri": [
+            24,
+            41,
+            61,
+            22,
+            7
+          ]
+        },
+        {
+          "ruota": "Roma",
+          "numeri": [
+            39,
+            4,
+            1,
+            78,
+            42
+          ]
+        },
+        {
+          "ruota": "Torino",
+          "numeri": [
+            32,
+            2,
+            30,
+            35,
+            26
+          ]
+        },
+        {
+          "ruota": "Venezia",
+          "numeri": [
+            69,
+            2,
+            88,
+            72,
+            13
+          ]
+        },
+        {
+          "ruota": "Nazionale",
+          "numeri": [
+            45,
+            73,
+            36,
+            71,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "data": "2025-11-21",
+      "ruote": [
+        {
+          "ruota": "Bari",
+          "numeri": [
+            77,
+            70,
+            43,
+            48,
+            85
+          ]
+        },
+        {
+          "ruota": "Cagliari",
+          "numeri": [
+            30,
+            6,
+            66,
+            14,
+            27
+          ]
+        },
+        {
+          "ruota": "Firenze",
+          "numeri": [
+            28,
+            33,
+            83,
+            36,
+            87
+          ]
+        },
+        {
+          "ruota": "Genova",
+          "numeri": [
+            53,
+            19,
+            90,
+            13,
+            6
+          ]
+        },
+        {
+          "ruota": "Milano",
+          "numeri": [
+            82,
+            37,
+            86,
+            57,
+            70
+          ]
+        },
+        {
+          "ruota": "Napoli",
+          "numeri": [
+            56,
+            74,
+            20,
+            62,
+            63
+          ]
+        },
+        {
+          "ruota": "Palermo",
+          "numeri": [
+            29,
+            44,
+            34,
+            7,
+            56
+          ]
+        },
+        {
+          "ruota": "Roma",
+          "numeri": [
+            1,
+            59,
+            45,
+            33,
+            27
+          ]
+        },
+        {
+          "ruota": "Torino",
+          "numeri": [
+            24,
+            59,
+            27,
+            1,
+            42
+          ]
+        },
+        {
+          "ruota": "Venezia",
+          "numeri": [
+            25,
+            21,
+            77,
+            87,
+            85
+          ]
+        },
+        {
+          "ruota": "Nazionale",
+          "numeri": [
+            26,
+            7,
+            40,
+            14,
+            51
+          ]
+        }
+      ]
+    },
+    {
+      "data": "2025-11-22",
+      "ruote": [
+        {
+          "ruota": "Bari",
+          "numeri": [
+            82,
+            8,
+            24,
+            45,
+            37
+          ]
+        },
+        {
+          "ruota": "Cagliari",
+          "numeri": [
+            7,
+            16,
+            67,
+            74,
+            35
+          ]
+        },
+        {
+          "ruota": "Firenze",
+          "numeri": [
+            76,
+            32,
+            44,
+            6,
+            51
+          ]
+        },
+        {
+          "ruota": "Genova",
+          "numeri": [
+            22,
+            77,
+            19,
+            27,
+            89
+          ]
+        },
+        {
+          "ruota": "Milano",
+          "numeri": [
+            46,
+            81,
+            56,
+            29,
+            85
+          ]
+        },
+        {
+          "ruota": "Napoli",
+          "numeri": [
+            68,
+            90,
+            80,
+            6,
+            47
+          ]
+        },
+        {
+          "ruota": "Palermo",
+          "numeri": [
+            31,
+            7,
+            43,
+            83,
+            19
+          ]
+        },
+        {
+          "ruota": "Roma",
+          "numeri": [
+            8,
+            68,
+            17,
+            12,
+            57
+          ]
+        },
+        {
+          "ruota": "Torino",
+          "numeri": [
+            87,
+            17,
+            61,
+            60,
+            58
+          ]
+        },
+        {
+          "ruota": "Venezia",
+          "numeri": [
+            27,
+            5,
+            17,
+            72,
+            50
+          ]
+        },
+        {
+          "ruota": "Nazionale",
+          "numeri": [
+            70,
+            76,
+            56,
+            81,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "data": "2025-11-25",
+      "ruote": [
+        {
+          "ruota": "Bari",
+          "numeri": [
+            6,
+            33,
+            14,
+            87,
+            73
+          ]
+        },
+        {
+          "ruota": "Cagliari",
+          "numeri": [
+            90,
+            73,
+            48,
+            35,
+            67
+          ]
+        },
+        {
+          "ruota": "Firenze",
+          "numeri": [
+            20,
+            66,
+            86,
+            79,
+            27
+          ]
+        },
+        {
+          "ruota": "Genova",
+          "numeri": [
+            39,
+            55,
+            23,
+            74,
+            60
+          ]
+        },
+        {
+          "ruota": "Milano",
+          "numeri": [
+            86,
+            34,
+            23,
+            18,
+            51
+          ]
+        },
+        {
+          "ruota": "Napoli",
+          "numeri": [
+            1,
+            12,
+            60,
+            11,
+            82
+          ]
+        },
+        {
+          "ruota": "Palermo",
+          "numeri": [
+            41,
+            78,
+            88,
+            71,
+            74
+          ]
+        },
+        {
+          "ruota": "Roma",
+          "numeri": [
+            66,
+            77,
+            24,
+            53,
+            11
+          ]
+        },
+        {
+          "ruota": "Torino",
+          "numeri": [
+            10,
+            90,
+            35,
+            77,
+            48
+          ]
+        },
+        {
+          "ruota": "Venezia",
+          "numeri": [
+            47,
+            79,
+            82,
+            5,
+            65
+          ]
+        },
+        {
+          "ruota": "Nazionale",
+          "numeri": [
+            88,
+            14,
+            15,
+            48,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "data": "2025-11-27",
+      "ruote": [
+        {
+          "ruota": "Bari",
+          "numeri": [
+            30,
+            6,
+            24,
+            65,
+            34
+          ]
+        },
+        {
+          "ruota": "Cagliari",
+          "numeri": [
+            3,
+            65,
+            15,
+            77,
+            79
+          ]
+        },
+        {
+          "ruota": "Firenze",
+          "numeri": [
+            4,
+            74,
+            10,
+            45,
+            18
+          ]
+        },
+        {
+          "ruota": "Genova",
+          "numeri": [
+            32,
+            21,
+            45,
+            81,
+            48
+          ]
+        },
+        {
+          "ruota": "Milano",
+          "numeri": [
+            25,
+            5,
+            15,
+            78,
+            86
+          ]
+        },
+        {
+          "ruota": "Napoli",
+          "numeri": [
+            34,
+            49,
+            52,
+            16,
+            5
+          ]
+        },
+        {
+          "ruota": "Palermo",
+          "numeri": [
+            1,
+            66,
+            76,
+            19,
+            11
+          ]
+        },
+        {
+          "ruota": "Roma",
+          "numeri": [
+            60,
+            16,
+            79,
+            22,
+            21
+          ]
+        },
+        {
+          "ruota": "Torino",
+          "numeri": [
+            7,
+            31,
+            23,
+            14,
+            83
+          ]
+        },
+        {
+          "ruota": "Venezia",
+          "numeri": [
+            75,
+            9,
+            6,
+            34,
+            31
+          ]
+        },
+        {
+          "ruota": "Nazionale",
+          "numeri": [
+            64,
+            12,
+            18,
+            30,
+            88
+          ]
+        }
+      ]
+    },
+    {
+      "data": "2025-11-28",
+      "ruote": [
+        {
+          "ruota": "Bari",
+          "numeri": [
+            80,
+            75,
+            84,
+            67,
+            37
+          ]
+        },
+        {
+          "ruota": "Cagliari",
+          "numeri": [
+            78,
+            30,
+            29,
+            81,
+            85
+          ]
+        },
+        {
+          "ruota": "Firenze",
+          "numeri": [
+            38,
+            57,
+            58,
+            7,
+            71
+          ]
+        },
+        {
+          "ruota": "Genova",
+          "numeri": [
+            43,
+            39,
+            1,
+            19,
+            82
+          ]
+        },
+        {
+          "ruota": "Milano",
+          "numeri": [
+            81,
+            5,
+            13,
+            52,
+            27
+          ]
+        },
+        {
+          "ruota": "Napoli",
+          "numeri": [
+            7,
+            27,
+            80,
+            16,
+            90
+          ]
+        },
+        {
+          "ruota": "Palermo",
+          "numeri": [
+            31,
+            26,
+            50,
+            51,
+            13
+          ]
+        },
+        {
+          "ruota": "Roma",
+          "numeri": [
+            75,
+            8,
+            49,
+            14,
+            87
+          ]
+        },
+        {
+          "ruota": "Torino",
+          "numeri": [
+            52,
+            67,
+            23,
+            65,
+            5
+          ]
+        },
+        {
+          "ruota": "Venezia",
+          "numeri": [
+            74,
+            49,
+            81,
+            67,
+            64
+          ]
+        },
+        {
+          "ruota": "Nazionale",
+          "numeri": [
+            56,
+            32,
+            28,
+            18,
+            21
           ]
         }
       ]
