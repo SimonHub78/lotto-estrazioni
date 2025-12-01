@@ -1,5 +1,5 @@
 {
-  "ultimo_aggiornamento": "2025-11-28",
+  "ultimo_aggiornamento": "2025-11-29",
   "estrazioni": [
     {
       "data": "2025-01-02",
@@ -21962,6 +21962,121 @@
             28,
             18,
             21
+          ]
+        }
+      ]
+    },
+    {
+      "data": "2025-11-29",
+      "ruote": [
+        {
+          "ruota": "Bari",
+          "numeri": [
+            72,
+            81,
+            38,
+            87,
+            2
+          ]
+        },
+        {
+          "ruota": "Cagliari",
+          "numeri": [
+            30,
+            26,
+            42,
+            46,
+            27
+          ]
+        },
+        {
+          "ruota": "Firenze",
+          "numeri": [
+            51,
+            25,
+            29,
+            48,
+            58
+          ]
+        },
+        {
+          "ruota": "Genova",
+          "numeri": [
+            71,
+            28,
+            26,
+            10,
+            7
+          ]
+        },
+        {
+          "ruota": "Milano",
+          "numeri": [
+            52,
+            21,
+            20,
+            51,
+            77
+          ]
+        },
+        {
+          "ruota": "Napoli",
+          "numeri": [
+            36,
+            23,
+            42,
+            34,
+            2
+          ]
+        },
+        {
+          "ruota": "Palermo",
+          "numeri": [
+            90,
+            80,
+            87,
+            30,
+            43
+          ]
+        },
+        {
+          "ruota": "Roma",
+          "numeri": [
+            78,
+            40,
+            75,
+            20,
+            44
+          ]
+        },
+        {
+          "ruota": "Torino",
+          "numeri": [
+            12,
+            61,
+            4,
+            21,
+            25
+          ]
+        },
+        {
+          "ruota": "Venezia",
+          "numeri": [
+            62,
+            22,
+            49,
+            46,
+            72
+          ]
+        },
+        {
+          "ruota": "Nazionale",
+          "numeri": [
+            45,
+            23,
+            58,
+            10,
+            62
           ]
         }
       ]
